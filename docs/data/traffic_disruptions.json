@@ -1,8 +1,8 @@
 {
   "source": "https://lanstrafikennorrbotten.se/trafikinformation",
-  "updated": "2026-12-16T01:31:55+00:00",
-  "active_count": 1,
-  "history_count": 10,
+  "updated": "2026-12-16T16:18:41+00:00",
+  "active_count": 2,
+  "history_count": 11,
   "items": [
     {
       "id": "1f63ffcd79394a6f",
@@ -11,7 +11,17 @@
       "body": "Med anledning av underhållsarbete på Prästgatan kan inte bussarna angöra hållplats Malmunddsviadukten på onsdag 16/12. Resenärer hänvisas till Luleå Busstation. Gäller linje 11, 20, 28 och 55.",
       "lines": [],
       "first_seen": "2026-12-16T01:31:55+00:00",
-      "last_seen": "2026-12-16T01:31:55+00:00",
+      "last_seen": "2026-12-16T16:18:41+00:00",
+      "active": true
+    },
+    {
+      "id": "5b6cff763a9552ea",
+      "status": "Planerade",
+      "title": "Jokkmokks marknad 2027",
+      "body": "Med anledning av Jokkmokks Marknad kan bussarna inte trafikera hållplatserna Västra Skolan, Ăsgatan och Ajjtte onsdag 3/2 kl 12.00 fram till måndag 8/2 kl 06.00. Resenärer hänvisas under denna period till Jokkmokks Busstation.",
+      "lines": [],
+      "first_seen": "2026-12-16T16:18:41+00:00",
+      "last_seen": "2026-12-16T16:18:41+00:00",
       "active": true
     },
     {
