@@ -1,9 +1,9 @@
 {
   "workflow": "Update freight diesel deliveries",
-  "run_id": 45038410247,
-  "run_url": "https://github.com/Lulea-statistik/pendling-transport-lulea/actions/runs/45038410247",
+  "run_id": 51090809019,
+  "run_url": "https://github.com/Lulea-statistik/pendling-transport-lulea/actions/runs/51090809019",
   "attempt": 1,
   "status": "success",
-  "commit": "cf03fc03c8bdaf5e6d2ab344fbd864dc314fc23c",
-  "updated_utc": "2026-11-22T15:27:36.909648+00:00"
+  "commit": "e77386933bd7463cc169fe3b2703983271adf312",
+  "updated_utc": "2026-12-22T15:06:07.934791+00:00"
 }
