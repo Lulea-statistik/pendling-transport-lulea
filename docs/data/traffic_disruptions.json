@@ -1,6 +1,6 @@
 {
   "source": "https://lanstrafikennorrbotten.se/trafikinformation",
-  "updated": "2026-12-22T12:57:33+00:00",
+  "updated": "2026-12-23T12:40:32+00:00",
   "active_count": 1,
   "history_count": 11,
   "items": [
@@ -11,7 +11,7 @@
       "body": "Med anledning av Jokkmokks Marknad kan bussarna inte trafikera hållplatserna Västra Skolan, Ăsgatan och Ajjtte onsdag 3/2 kl 12.00 fram till måndag 8/2 kl 06.00. Resenärer hänvisas under denna period till Jokkmokks Busstation.",
       "lines": [],
       "first_seen": "2026-12-16T16:18:41+00:00",
-      "last_seen": "2026-12-22T12:57:33+00:00",
+      "last_seen": "2026-12-23T12:40:32+00:00",
       "active": true
     },
     {
