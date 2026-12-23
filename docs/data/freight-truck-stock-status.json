@@ -1,9 +1,9 @@
 {
   "workflow": "Update freight registered trucks",
-  "run_id": 45255760928,
-  "run_url": "https://github.com/Lulea-statistik/pendling-transport-lulea/actions/runs/45255760928",
+  "run_id": 51372455217,
+  "run_url": "https://github.com/Lulea-statistik/pendling-transport-lulea/actions/runs/51372455217",
   "attempt": 1,
   "status": "success",
-  "commit": "19c106c5ddfe6c11b4ae851c6408b06a99aaca3f",
-  "updated_utc": "2026-11-23T20:06:02.349937+00:00"
+  "commit": "4139be8885ffd2bc1d8cd01f2b4e44ad5e5bca37",
+  "updated_utc": "2026-12-23T15:44:36.795908+00:00"
 }
