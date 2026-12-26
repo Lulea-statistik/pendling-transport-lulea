@@ -1,8 +1,8 @@
 {
   "source": "https://lanstrafikennorrbotten.se/trafikinformation",
-  "updated": "2026-12-25T12:36:13+00:00",
-  "active_count": 1,
-  "history_count": 11,
+  "updated": "2026-12-26T11:55:57+00:00",
+  "active_count": 2,
+  "history_count": 12,
   "items": [
     {
       "id": "5b6cff763a9552ea",
@@ -11,7 +11,17 @@
       "body": "Med anledning av Jokkmokks Marknad kan bussarna inte trafikera hållplatserna Västra Skolan, Ăsgatan och Ajjtte onsdag 3/2 kl 12.00 fram till måndag 8/2 kl 06.00. Resenärer hänvisas under denna period till Jokkmokks Busstation.",
       "lines": [],
       "first_seen": "2026-12-16T16:18:41+00:00",
-      "last_seen": "2026-12-25T12:36:13+00:00",
+      "last_seen": "2026-12-26T11:55:57+00:00",
+      "active": true
+    },
+    {
+      "id": "42eb18b1e32662f6",
+      "status": "Planerade",
+      "title": "Plötslig ishalka Norrbottens kustland - risk för förseningar",
+      "body": "Under lördag kväll sprider sig regn, som kan vara underkylt eller ha inslag av snöfall, upp söderifrån. Med temperaturen i vägytorna i allmänhet under noll grader väntas ishalka som följd och det finns risk för förseningar eller inställda avgångar i kollektivtrafiken. Vi ber dig som resenär att ha överseende för ev förseningar i busstrafiken och planera väl för din resa. Välj om möjligt en tidigare avgång. Håll dig informerad via Länstrafikens kanaler om trafikläget och ev inställda turer samt SMHI:s hemsida för uppdateringar kring ev vädervarningar. Nederbörden drar bort österut under söndag eftermiddag och följs av uppklarnande väder med ytterligare påfrysning av eventuellt fortfarande våta vägar.",
+      "lines": [],
+      "first_seen": "2026-12-26T11:55:57+00:00",
+      "last_seen": "2026-12-26T11:55:57+00:00",
       "active": true
     },
     {
